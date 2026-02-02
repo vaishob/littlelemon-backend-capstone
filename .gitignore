@@ -1,0 +1,20 @@
+# Ignore Python bytecode and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Ignore SQLite database files
+db.sqlite3
+
+# Ignore macOS Finder metadata
+.DS_Store
+
+# Ignore virtual environment directories
+venv/
+env/
+
+# Ignore environment variables or secret configuration files
+.env
+
+# Ignore Pipfile.lock if you prefer to lock dependencies locally only
+Pipfile.lock
